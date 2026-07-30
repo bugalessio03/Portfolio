@@ -5,7 +5,7 @@ export const cinematographyProjects = [
         synopsis: "Diabolich, the Turin killer who has never been found since 1958. In the victim's apartment there are two cups, cut-out photos and a letter for the police: 'Will you be able to discover the killer?'. What is left is very little, a victim fading more and more into her own anonymity.",
         role: "Director & Screenwriter",
         festival: "Docufiction",
-        videoUrl: "https://youtu.be/NUCoPVbBMmo",
+        videoUrl: "https://www.youtube.com/watch?v=BRsi1rDsfqE",
         previewImg: "/griglia_15.png"
     },
     {
