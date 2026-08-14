@@ -405,45 +405,47 @@ export default function App() {
               <section id="releases" className="sezione-verticale-schermo-intero sezione-releases-nuova">
                 <h2 className="titolo-releases">LATEST RELEASES</h2>
                 <div className="griglia-lavori">
-                  {automaticLatestReleases.map((release, index) => (
-                      <div
-                          key={`release-${release.id}-${index}`}
-                          className="box-lavoro item-latest-release-card"
-                          onClick={() => {
-                            if (release.type === 'cinematography') {
-                              const indexCine = cinematographyProjects.findIndex(p => p.id === release.id);
-                              if (indexCine !== -1) setActiveCineIndex(indexCine);
-                              scrollToSection('cinematography');
-                            } else if (release.type === 'games') {
-                              const indexGame = gamesProjects.findIndex(p => p.id === release.id);
-                              if (indexGame !== -1) {
-                                setActiveGameIndex(indexGame);
-                                setMediaIndex(0);
-                              }
-                              scrollToSection('games');
-                            } else if (release.type === 'soundtrack') {
-                              setActiveTrack(release.trackData || release);
-                              scrollToSection('soundtracks');
-                            }
-                          }}
-                          style={{
-                            backgroundImage: `url(${getReleaseImage(release)})`,
-                            backgroundSize: 'cover',
-                            backgroundPosition: 'center',
-                            cursor: 'pointer'
-                          }}
-                      >
-                        <div
-                            className="release-image-mobile"
-                            style={{ backgroundImage: `url(${getReleaseImage(release)})` }}
-                        ></div>
-                        <div className="info-release-card">
-                          <span className="tag-categoria-orange">{release.type.toUpperCase()}</span>
-                          <h4>{release.title}</h4>
-                          <p>{release.album || release.role || "Original Track"}</p>
-                        </div>
-                      </div>
-                  ))}
+                  {automaticLatestReleases
+                      .slice(0, 3) // 🚀 Mostra solo i primi 3 elementi
+                      .map((release, index) => (
+                          <div
+                              key={`release-${release.id}-${index}`}
+                              className="box-lavoro item-latest-release-card"
+                              onClick={() => {
+                                if (release.type === 'cinematography') {
+                                  const indexCine = cinematographyProjects.findIndex(p => p.id === release.id);
+                                  if (indexCine !== -1) setActiveCineIndex(indexCine);
+                                  scrollToSection('cinematography');
+                                } else if (release.type === 'games') {
+                                  const indexGame = gamesProjects.findIndex(p => p.id === release.id);
+                                  if (indexGame !== -1) {
+                                    setActiveGameIndex(indexGame);
+                                    setMediaIndex(0);
+                                  }
+                                  scrollToSection('games');
+                                } else if (release.type === 'soundtrack') {
+                                  setActiveTrack(release.trackData || release);
+                                  scrollToSection('soundtracks');
+                                }
+                              }}
+                              style={{
+                                backgroundImage: `url(${getReleaseImage(release)})`,
+                                backgroundSize: 'cover',
+                                backgroundPosition: 'center',
+                                cursor: 'pointer'
+                              }}
+                          >
+                            <div
+                                className="release-image-mobile"
+                                style={{ backgroundImage: `url(${getReleaseImage(release)})` }}
+                            ></div>
+                            <div className="info-release-card">
+                              <span className="tag-categoria-orange">{release.type.toUpperCase()}</span>
+                              <h4>{release.title}</h4>
+                              <p>{release.album || release.role || "Original Track"}</p>
+                            </div>
+                          </div>
+                      ))}
                 </div>
               </section>
 
