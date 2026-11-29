@@ -375,7 +375,7 @@ export default function App() {
               {/* HOME */}
               <section id="home" className="sezione-verticale-schermo-intero">
                 <div className="testi-principali-nuovi">
-                  <h1 className="titolo-elegante">Director, DOP<br /><span className="trattino-testo">Compser</span></h1>
+                  <h1 className="titolo-elegante">Director, DOP<br /><span className="trattino-testo">Composer</span></h1>
                   <p className="descrizione-hero">
                     “If you look for a meaning, you’ll miss everything that happens.”
                   </p>
