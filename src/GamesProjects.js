@@ -9,7 +9,7 @@ export const gamesProjects = [
         previewImg: "/Lotus_Hotel_1.png", // 👈 AGGIUNGI QUESTA RIGA (puoi cambiare il link con l'immagine che preferisci)
         mediaList: [
             "https://www.youtube.com/watch?v=j2clNd6q6G8",
-            "/Lotus_Hotel_1"
+
         ]
     },
     {
