@@ -2,7 +2,9 @@ export const cinematographyProjects = [
     {
         id: 1,
         title: "KNOCKOUT",
-        synopsis: "--",
+        synopsis: "Pietro, quattordici anni, sogna di essere forte e rispettato come un pugile invincibile. Quando\n" +
+            "viene trascinato nel giro di spaccio del fratello maggiore, proverà a vincere il suo primo match.\n" +
+            "Ma il knock out che otterrà sarà reale e irreversibile.",
         role: "DOP & colorist",
         festival: "",
         videoUrl: "--",
@@ -20,10 +22,10 @@ export const cinematographyProjects = [
     {
         id: 3,
         title: "Lost Deer",
-        synopsis: "Animated short film currently in production using Blender and Unreal Engine 5. If interested to collaborate, please contact me!",
+        synopsis: "Animated short film currently in production using Blender. If interested to collaborate, please contact me!",
         role: "3D Artist & Director",
         festival: "",
-        videoUrl: "https://youtu.be/r9lw0jV9nvY",
+        videoUrl: "https://youtu.be/ZQOUnK2cgHk",
         previewImg: "/Lost_Deer_Anteprima.png"
     },
     {
