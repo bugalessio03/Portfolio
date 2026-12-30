@@ -57,7 +57,7 @@ export const cinematographyProjects = [
     },
     {
         id: 7,
-        title: "The Girl who could hear to her dreams",
+        title: "The Girl who could hear her dreams",
         synopsis: "A deaf girl having the same dream every night: she could hear music where others hear normal noises. One day that dream became reality.",
         role: "Director",
         festival: "",
